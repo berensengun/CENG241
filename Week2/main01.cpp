@@ -1,17 +1,5 @@
 #include <iostream>
 
-namespace ScopeA {
-    void print() {
-        std::cout << "Namespace Scope A\n";
-    }
-}
-
-namespace ScopeB {
-    void print() {
-        std::cout << "Namespace Scope B\n";
-    }
-}
-
 namespace Sunrise {
     void print() {
         std::cout << "The sun rises in the morning.\n";
@@ -27,8 +15,6 @@ namespace Sunset {
 }
 
 int main() {
-    ScopeA::print();
-    ScopeB::print();
     Sunrise::print();
     Sunset::print();
 }
